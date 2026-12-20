@@ -2,6 +2,4 @@
 
 [Enter](https://prototypeversions.github.io/MathExperimentR/)
 
-[Capsule](FIRST_CONTACT_DOOR.txt)
-
-Encoded, not encrypted.
+[Research instructions](FIRST_CONTACT.txt)
