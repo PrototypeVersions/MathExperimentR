@@ -4,7 +4,7 @@ Use this as optional context for FIRST CONTACT. Begin with mathematics, not a de
 
 ## A small technical trajectory
 
-Let V be the space of functions from the Boolean cube {0,1}^n to F_2. Write f(x)=sum_S c_S prod_(i in S) x_i, using the unique multilinear representation. For the indicator vector 1_T, f(1_T)=sum_(S subset T)c_S. Boolean-lattice inversion recovers c_T=sum_(S subset T) f(1_S) over F_2. Consequently evaluation on the Hamming ball of radius r is an isomorphism from the degree-at-most-r subspace to F_2^(sum_(j<=r) binom(n,j)). The kernel on V consists of exactly the monomials of degree greater than r. This is standard Boolean polynomial algebra.
+Let V be the space of functions from the Boolean cube {0,1}^n to F_2. Write f(x)=sum_S c_S prod_(i in S) x_i, using the unique multilinear representation. For the indicator vector 1_T, f(1_T)=sum_(S subset T)c_S. Boolean-lattice inversion recovers c_T=sum_(S subset T) f(1_S) over F_2. Consequently evaluation on the Hamming ball of radius r is an isomorphism from the degree-at-most-r subspace to F_2^(sum_(j<=r) binom(n,j)). The kernel of evaluation on V is the span of the monomials of degree greater than r. This is standard Boolean polynomial algebra.
 
 A next technical question: can fewer evaluation points identify every polynomial of degree at most r? No. The domain dimension D=sum_(j<=r)binom(n,j), and each evaluation is a linear functional, so fewer than D have nontrivial common kernel. The Hamming ball attains D. Adaptive evaluation does not improve deterministic exact worst-case recovery: follow the all-zero path and take a nonzero polynomial in the kernel of the evaluations on that path.
 
